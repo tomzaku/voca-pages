@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Voca — Daily Vocabulary</title>
+    <!-- The /widget page sits in another app's card: see-through from the first paint, not once React has loaded. -->
+    <script>
+      if (/\/widget\/?$/.test(location.pathname)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.classList.add('widget');
+      }
+    </script>
+    <style>
+      html.widget, html.widget body { background: transparent !important; color-scheme: normal; }
+    </style>
 
     <!-- PWA / installed-app appearance -->
     <meta name="theme-color" content="#0d1120" />
@@ -17,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Patrick Hand + Caveat power the hand-written look of the Pro mind map -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Patrick+Hand&family=Caveat:wght@600;700&family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-9DPwV7l2.js"></script>
+    <script type="module" crossorigin src="/assets/index-BQwsXMOJ.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BpjdkyUZ.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
