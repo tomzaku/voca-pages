@@ -1,0 +1,1 @@
+import{x as n,da as i}from"./index-CFKLlyxB.js";function l(e,t){return e.dueAt===null||Date.parse(e.dueAt)>t}function r(e){return e.practiceNumber!=null?n("tests.practiceTitle",{n:e.practiceNumber}):e.title}function c(e){return i().find(t=>t.system&&t.id===e.collectionId)?.name??e.collectionName}export{c as a,l as i,r as t};
