@@ -1,0 +1,1 @@
+function o(e,a){const r=Math.max(1,Math.round((a-Date.now())/6e4));if(r<60)return e.formatRelativeTime(r,"minute");const t=Math.round(r/60);return t<24?e.formatRelativeTime(t,"hour"):e.formatRelativeTime(Math.round(t/24),"day",{numeric:"auto"})}export{o as r};
