@@ -1,0 +1,1 @@
+import{S as n,er as i}from"./index-b4jfNo-N.js";function l(e,t){return e.dueAt===null||Date.parse(e.dueAt)>t}function a(e){return e.practiceNumber!=null?n("tests.practiceTitle",{n:e.practiceNumber}):e.title}function c(e){return i().find(t=>t.system&&t.id===e.collectionId)?.name??e.collectionName}export{c as a,l as i,a as t};

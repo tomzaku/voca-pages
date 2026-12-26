@@ -1,1 +1,0 @@
-import{z as e,j as s,L as i,M as o}from"./index-T89BDBpk.js";function r(n){e(a=>s.jsxs("span",{className:"flex items-center gap-3",children:[s.jsx("span",{children:n}),s.jsx(i,{to:"/pro",onClick:()=>e.dismiss(a.id),className:"shrink-0 font-bold text-accent-cyan hover:underline",children:s.jsx(o,{id:"pro.get"})})]}),{icon:"👑",duration:5e3})}export{r as p};
