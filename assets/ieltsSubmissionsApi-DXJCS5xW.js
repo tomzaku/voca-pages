@@ -1,1 +1,0 @@
-import{U as t}from"./index-CYs3hJAT.js";async function r(s,i){return await t.get("/ielts-submissions",{params:{after:s,limit:i},quiet:!0})??{submissions:[],hasMore:!1,cursor:null}}async function o(s){return(await t.post("/ielts-submissions",s)).submission}export{r as l,o as s};
